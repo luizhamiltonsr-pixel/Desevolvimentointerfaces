@@ -4,7 +4,7 @@ Repositório com as atividades práticas da disciplina Desenvolvimento de Interf
 
 - **Estudante:** Luiz Hamilton
 - **Curso:** Análise e Desenvolvimento de Sistemas (CEUB)
-- **Disciplina:** Desenvolvimento de Interface, Turma A
+- **Disciplina:** Desenvolvimento de Interface, Turma B
 - **Professora:** Kadidja Valéria
 
 ## Sobre o projeto
