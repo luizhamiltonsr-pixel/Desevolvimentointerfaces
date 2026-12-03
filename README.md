@@ -1,120 +1,108 @@
-# 💻 Desenvolvimento de Interface
+# Desenvolvimento de Interface: Módulo JavaScript
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+Repositório com as atividades práticas da disciplina Desenvolvimento de Interface.
 
-> Repositório com as atividades práticas e os projetos desenvolvidos na disciplina **Desenvolvimento de Interface**, do curso de Análise e Desenvolvimento de Sistemas.
+- **Estudante:** Luiz Hamilton
+- **Curso:** Análise e Desenvolvimento de Sistemas (CEUB)
+- **Disciplina:** Desenvolvimento de Interface, Turma A
+- **Professora:** Kadidja Valéria
 
-| | |
+## Sobre o projeto
+
+O objetivo é construir interfaces web interativas usando HTML para a estrutura, CSS para a apresentação e JavaScript para o comportamento.
+
+## Aula 01: Introdução, variáveis e operadores
+
+### Conteúdos
+
+- Papel do HTML, CSS e JavaScript
+- Variáveis com `let` e `const`
+- Tipos de dados: String, Number, Boolean, Undefined e Null
+- Operadores aritméticos, de atribuição, de comparação e lógicos
+- Uso de `console.log()` e `typeof`
+
+### Atividades
+
+- **Cadastro simples de usuário:** armazena e exibe dados no console.
+- **Calculadora de operações:** soma, subtração, multiplicação e divisão, com bloqueio de divisão por zero.
+- **Calculadora de média:** média de três notas, com validação de campos vazios e de notas entre 0 e 10.
+
+## Aula 02: Entrada de dados, DOM e condicionais
+
+### Conteúdos
+
+- Localização de elementos com `getElementById()`
+- Leitura de campos com `.value` e conversão com `Number()`
+- Eventos de clique com `addEventListener()`
+- Estruturas condicionais `if`, `else if` e `else`
+- Operadores lógicos e validação de entradas
+
+### Atividades
+
+- **Verificador de idade:** valida a idade e informa se a pessoa é maior ou menor de idade.
+- **Calculadora de média e situação:** média igual ou superior a 6 resulta em Aprovado; abaixo disso, Recuperação.
+- **Exercícios de fixação:** par ou ímpar, desconto, acesso, saudação no DOM, classificação de temperatura e desafio de validação.
+
+## Aula 03: DOM, eventos e projeto integrador
+
+### Conteúdos
+
+- Seleção de elementos com `querySelector()`
+- Alteração de texto com `textContent`
+- Eventos de clique
+- Validação com `some()` e `Number.isNaN()`
+- Organização do código em funções
+- Testes e documentação
+
+### Projeto: calculadora de média
+
+A aplicação recebe o nome do estudante e três notas, valida os dados, calcula a média e mostra a situação na própria página.
+
+| Média | Situação |
 |---|---|
-| 👨‍🎓 **Estudante** | Luiz Hamilton |
-| 🎓 **Curso** | Análise e Desenvolvimento de Sistemas |
-| 📚 **Disciplina** | Desenvolvimento de Interface — Turma A |
-| 👩‍🏫 **Professora** | Kadidja Valéria |
+| 7 ou mais | Aprovado |
+| De 5 até menos de 7 | Recuperação |
+| Menos de 5 | Reprovado |
 
----
+Os testes do projeto são registrados no arquivo `registro-de-testes.md`.
 
-## 📑 Sumário
+## Estrutura do repositório
 
-- [Sobre o projeto](#-sobre-o-projeto)
-- [Cronograma das aulas](#️-cronograma-das-aulas)
-- [Aula 01: Introdução ao JavaScript](#-aula-01-introdução-ao-javascript)
-- [Tecnologias e ferramentas](#️-tecnologias-e-ferramentas)
-- [Como executar](#-como-executar)
-- [Aprendizados](#-aprendizados)
-
----
-
-## 🎯 Sobre o projeto
-
-O objetivo deste repositório é aplicar na prática os conhecimentos adquiridos em sala de aula, por meio de exercícios e pequenos projetos. A cada aula, uma nova atividade é acrescentada, registrando a minha evolução ao longo da disciplina.
-
----
-
-## 🗓️ Cronograma das aulas
-
-| Aula | Tema | Conteúdos |
-|:---:|---|---|
-| 01 | Fundamentos de JavaScript | Variáveis, tipos de dados e operadores |
-| 02 | Condicionais e DOM | Entrada de dados e interfaces que tomam decisões |
-| 03 | Repetições e funções | Automatização e reutilização de código |
-| 04 | Eventos e manipulação do DOM | Interatividade em páginas web |
-| Seguintes | Projetos integradores | Interfaces completas e projetos práticos |
-
----
-
-## 📘 Aula 01: Introdução ao JavaScript
-
-### Conteúdos estudados
-
-- **Variáveis:** `let` e `const`
-- **Tipos de dados**
-- **Operadores:** aritméticos, de atribuição, de comparação e lógicos
-
-### Atividades desenvolvidas
-
-| Atividade | Descrição |
-|---|---|
-| 👤 Cadastro de usuário | Cadastro simples de um usuário |
-| 🧮 Calculadora | Operações matemáticas |
-| 📊 Média de notas | Cálculo da média de notas |
-
-### Exemplo dos conceitos
-
-```javascript
-const nota1 = 8;
-const nota2 = 7;
-
-let media = (nota1 + nota2) / 2; // operadores aritméticos
-let aprovado = media >= 7;       // operador de comparação
-
-console.log(`Média: ${media} | Aprovado: ${aprovado}`);
+```text
+.
+├── aula01-javascript/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── aula02-javascript/
+│   ├── index.html
+│   └── script.js
+├── laboratorio-media/
+│   ├── index.html
+│   └── script.js
+├── aula03-calculadora-media/
+│   ├── index.html
+│   ├── estilo.css
+│   ├── script.js
+│   └── registro-de-testes.md
+└── README.md
 ```
 
----
+## Tecnologias e ferramentas
 
-## 🛠️ Tecnologias e ferramentas
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+- Visual Studio Code
 
-| Tecnologia | Uso |
-|---|---|
-| HTML5 | Estrutura das páginas |
-| CSS3 | Estilização |
-| JavaScript | Lógica e interatividade |
-| Git | Controle de versão |
-| GitHub | Hospedagem do repositório |
-| Visual Studio Code | Editor de código |
+## Como executar
 
----
+1. Faça o download ou clone este repositório.
+2. Abra a pasta da atividade desejada.
+3. Abra o arquivo `index.html` no navegador ou use o Live Server.
+4. Para acompanhar mensagens e erros, pressione F12 e acesse a aba Console.
 
-## 🚀 Como executar
+## Aprendizados
 
-1. Clone este repositório (ou baixe o arquivo ZIP):
-
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
-
-2. Abra a pasta do projeto no Visual Studio Code.
-3. Entre na pasta da aula desejada.
-4. Abra o arquivo `index.html` no navegador.
-
----
-
-## 🧠 Aprendizados
-
-### Aula 01
-
-**O que aprendi:**
-- _Escreva aqui. Ex.: a diferença entre `let` e `const`._
-
-**Dificuldades encontradas:**
-- _Escreva aqui._
-
----
-
-## 👨‍💻 Autor
-
-Desenvolvido por **Luiz Hamilton**, estudante de Análise e Desenvolvimento de Sistemas.
+Nestas aulas, o foco foi evoluir dos fundamentos da linguagem até uma aplicação que recebe dados, valida, calcula e responde ao usuário.
