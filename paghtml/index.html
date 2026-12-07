@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O mundo da web</title>
+  <style>
+    :root {
+      --roxo-escuro: #2b0334;
+      --roxo: #662c92;
+      --lilas: #c9a7e8;
+      --laranja: #f2994a;
+      --papel: #f4f1f6;
+      --branco: #fffdfe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--papel);
+      color: var(--roxo-escuro);
+      line-height: 1.7;
+    }
+    header {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 2.5rem 1.5rem;
+      color: var(--papel);
+      background:
+        radial-gradient(circle at 20% 30%, #8e4bc2 0, transparent 45%),
+        radial-gradient(circle at 80% 80%, #f2994a55 0, transparent 40%),
+        linear-gradient(135deg, #2b0334, #662c92);
+    }
+    .vidro {
+      max-width: 380px;
+      width: 100%;
+      background: rgba(255, 253, 254, 0.14);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 253, 254, 0.35);
+      border-radius: 18px;
+      padding: 2rem;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    }
+    header h1 { margin: 0; font-size: 2.6rem; letter-spacing: 0.04em; line-height: 1.15; }
+    header p { margin: 0.6rem 0 0; font-style: italic; color: #ead9f6; }
+    main { max-width: 860px; margin: 0 auto; padding: 2rem 1.25rem; }
+    section {
+      background: var(--branco);
+      border-radius: 14px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 14px rgba(43, 3, 52, 0.08);
+    }
+    h2 { margin-top: 0; color: var(--roxo); border-bottom: 2px solid var(--laranja); padding-bottom: 0.4rem; }
+    h3 { color: var(--roxo); margin: 1rem 0 0.4rem; }
+    p { margin: 0 0 1rem; }
+    .colunas, .galeria { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .galeria { gap: 1rem; }
+    @media (min-width: 700px) {
+      .colunas { grid-template-columns: 1fr 1fr; }
+      .galeria { grid-template-columns: repeat(3, 1fr); }
+    }
+    .galeria figure { margin: 0; }
+    .galeria svg { width: 100%; height: 160px; border-radius: 12px; display: block; }
+    figcaption { font-size: 0.9rem; color: var(--roxo); margin-top: 0.4rem; font-style: italic; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+    th, td { text-align: left; padding: 0.6rem 0.5rem; border-bottom: 1px solid #e4d6ef; vertical-align: top; }
+    th { color: var(--roxo); }
+    ul, ol { padding-left: 1.2rem; margin: 0; }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--roxo); font-weight: bold; }
+    a:hover { color: var(--laranja); }
+    code { font-family: Consolas, monospace; background: #efe6f6; padding: 0 .3em; border-radius: 4px; }
+    footer { text-align: center; background: var(--roxo-escuro); color: #ead9f6; padding: 1.5rem; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="vidro">
+      <h1>O mundo da web</h1>
+      <p>Da estrutura ao comportamento, em poucas linhas</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Como uma página é construída</h2>
+      <p>
+        Toda página web combina três tecnologias, cada uma com um papel. O HTML descreve
+        a estrutura, o CSS cuida da aparência e o JavaScript define o comportamento.
+      </p>
+      <ol>
+        <li><strong>HTML:</strong> títulos, parágrafos, listas, tabelas, imagens e links.</li>
+        <li><strong>CSS:</strong> cores, fontes, espaçamentos e layout que se adapta ao celular.</li>
+        <li><strong>JavaScript:</strong> lê dados, valida entradas e responde aos cliques.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Galeria</h2>
+      <div class="galeria">
+        <figure>
+          <svg viewBox="0 0 200 160" role="img" aria-label="Colchetes angulares em roxo, que lembram uma tag HTML">
+            <rect width="200" height="160" fill="#662c92"/>
+            <text x="100" y="95" font-size="54" text-anchor="middle" fill="#f4f1f6" font-family="Consolas, monospace">&lt;/&gt;</text>
+          </svg>
+          <figcaption>HTML, a estrutura da página.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 200 160" role="img" aria-label="Chaves em laranja, que lembram uma regra CSS">
+            <rect width="200" height="160" fill="#f2994a"/>
+            <text x="100" y="95" font-size="54" text-anchor="middle" fill="#2b0334" font-family="Consolas, monospace">{ css }</text>
+          </svg>
+          <figcaption>CSS, a aparência da página.</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 200 160" role="img" aria-label="Sigla JS em fundo escuro">
+            <rect width="200" height="160" fill="#2b0334"/>
+            <text x="100" y="100" font-size="62" text-anchor="middle" fill="#c9a7e8" font-family="Consolas, monospace">JS</text>
+          </svg>
+          <figcaption>JavaScript, o comportamento da página.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="colunas">
+      <section>
+        <h2>Tipos de dados</h2>
+        <table>
+          <tr><th>Tipo</th><th>Exemplo</th></tr>
+          <tr><td>String</td><td><code>"Olá"</code></td></tr>
+          <tr><td>Number</td><td><code>19</code></td></tr>
+          <tr><td>Boolean</td><td><code>true</code></td></tr>
+          <tr><td>Undefined</td><td><code>let x;</code></td></tr>
+          <tr><td>Null</td><td><code>null</code></td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Passo a passo para testar</h2>
+        <ol>
+          <li>Abra o arquivo <code>index.html</code> no navegador.</li>
+          <li>Pressione <code>F12</code> e abra a aba Console.</li>
+          <li>Digite um valor e observe a resposta da página.</li>
+          <li>Altere o código no editor e atualize a página.</li>
+        </ol>
+      </section>
+    </div>
+
+    <section>
+      <h2>Variáveis</h2>
+      <h3><code>let</code></h3>
+      <p>Guarda um valor que pode mudar durante a execução do programa.</p>
+      <h3><code>const</code></h3>
+      <p>Guarda um valor que não pode ser reatribuído. É a escolha padrão quando o valor não muda.</p>
+    </section>
+
+    <section>
+      <h2>Curiosidades</h2>
+      <ul>
+        <li>O HTML não é uma linguagem de programação, e sim de marcação.</li>
+        <li>O JavaScript foi criado para rodar no navegador, mas hoje também roda em servidores.</li>
+        <li>Um mesmo HTML pode ter aparências diferentes só trocando o CSS.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Quer saber mais?</h2>
+      <p>
+        A documentação da MDN reúne guias de HTML, CSS e JavaScript:
+        <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener">Acesse a MDN Web Docs</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Página feita como atividade de HTML por Luiz Hamilton.</p>
+  </footer>
+</body>
+</html>
